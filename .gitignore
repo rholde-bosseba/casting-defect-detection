@@ -1,0 +1,32 @@
+
+---
+
+## Étape 6 — Créer le `.gitignore`
+
+À la racine, pour ne pas committer ce qui ne doit pas l'être :
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter / Kaggle
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.kaggle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
+
+# Model weight files that are NOT part of the release
+# (keep defect_detector.onnx and defect_detector.onnx.data, exclude the checkpoints)
+models/*.pt
+models/*.keras

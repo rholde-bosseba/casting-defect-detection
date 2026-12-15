@@ -1,0 +1,22 @@
+{
+  "winner": "pt_resnet18_ft",
+  "onnx_file": "defect_detector.onnx",
+  "threshold": 0.14614123106002808,
+  "input_contract": "grayscale 224x224, PIL bilinear, float32 in [0,1], NCHW; normalisation inside the model",
+  "batch_size": 1,
+  "onnx_parity_max_abs_diff": 6e-06,
+  "test_metrics_onnx": {
+    "thr": 0.1461,
+    "acc": 0.986,
+    "precision": 0.9784,
+    "recall": 1.0,
+    "f1": 0.9891,
+    "pr_auc": 1.0,
+    "roc_auc": 1.0,
+    "tp": 453,
+    "fp": 10,
+    "fn": 0,
+    "tn": 252
+  },
+  "opset": 18
+}

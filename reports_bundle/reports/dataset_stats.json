@@ -1,0 +1,41 @@
+{
+  "dataset": "Real-life industrial dataset of casting product (Kaggle, ravirajsinh45)",
+  "used_folder": "casting_data/casting_data (300x300); casting_512x512 used for analysis only",
+  "classes": {
+    "0": "ok_front",
+    "1": "def_front (positive)"
+  },
+  "seed": 42,
+  "img_size": 224,
+  "val_frac": 0.15,
+  "removed_from_train_exact_dup_of_test": 64,
+  "split_counts": {
+    "train": {
+      "ok_front": 2389,
+      "def_front": 3194
+    },
+    "val": {
+      "ok_front": 422,
+      "def_front": 564
+    },
+    "test": {
+      "ok_front": 262,
+      "def_front": 453
+    }
+  },
+  "splits_csv_md5": "c07ba0d8603f0afed9faf9f82c990497",
+  "input_contract": "grayscale, PIL bilinear resize to 224x224, float32 in [0,1]; channel replication and normalisation are inside each model",
+  "augmentation_train_only": {
+    "hflip_p": 0.5,
+    "vflip_p": 0.5,
+    "rot90": "k ~ U{0,1,2,3}",
+    "contrast": [
+      0.9,
+      1.1
+    ],
+    "brightness": [
+      -0.1,
+      0.1
+    ]
+  }
+}

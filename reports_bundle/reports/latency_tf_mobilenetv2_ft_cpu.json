@@ -1,0 +1,9 @@
+{
+  "model": "tf_mobilenetv2_ft",
+  "device": "cpu",
+  "framework": "tensorflow",
+  "median_ms": 23.781113500035644,
+  "p90_ms": 25.01011159997688,
+  "n": 200,
+  "cpu_count": 4
+}

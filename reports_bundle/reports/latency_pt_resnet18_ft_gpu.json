@@ -1,0 +1,8 @@
+{
+  "model": "pt_resnet18_ft",
+  "device": "gpu",
+  "framework": "pytorch",
+  "median_ms": 3.226100500114626,
+  "p90_ms": 3.2926694001162105,
+  "n": 200
+}

@@ -1,0 +1,10 @@
+{
+  "model": "pt_scratch_cnn",
+  "device": "cpu",
+  "framework": "pytorch",
+  "median_ms": 26.373057999990124,
+  "p90_ms": 27.671824499839204,
+  "n": 200,
+  "cpu_count": 4,
+  "torch_threads": 2
+}

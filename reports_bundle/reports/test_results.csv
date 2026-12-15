@@ -1,0 +1,5 @@
+model,framework,selected,size_MB,thr_tuned,val_recall@thr,val_fp@thr,test_recall@0.5,test_precision@0.5,test_f1@0.5,test_fn@0.5,test_fp@0.5,test_recall@thr,test_precision@thr,test_f1@thr,test_acc@thr,test_fn@thr,test_fp@thr,test_pr_auc,test_roc_auc,latency_gpu_ms,latency_cpu_ms
+pt_scratch_cnn,PyTorch,False,1.57,0.09156,1.0,3,0.9956,1.0,0.9978,2,0,1.0,0.9978,0.9989,0.9986,0,1,1.0,1.0,1.15,26.37
+pt_resnet18_ft,PyTorch,True,44.79,0.1461,1.0,8,1.0,1.0,1.0,0,0,1.0,0.9784,0.9891,0.986,0,10,1.0,1.0,3.23,29.61
+tf_scratch_cnn,TensorFlow,False,1.63,0.06329,1.0,10,0.9956,1.0,0.9978,2,0,1.0,0.9763,0.988,0.9846,0,11,1.0,1.0,1.62,13.96
+tf_mobilenetv2_ft,TensorFlow,True,9.63,0.07804,1.0,8,0.9978,1.0,0.9989,1,0,1.0,0.9826,0.9912,0.9888,0,8,1.0,1.0,5.12,23.78

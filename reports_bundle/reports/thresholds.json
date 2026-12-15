@@ -1,0 +1,10 @@
+{
+  "target_val_recall": 1.0,
+  "rule": "highest threshold with val recall >= target",
+  "thresholds": {
+    "pt_scratch_cnn": 0.0915568545460701,
+    "pt_resnet18_ft": 0.14614123106002808,
+    "tf_scratch_cnn": 0.06329453736543655,
+    "tf_mobilenetv2_ft": 0.07804469764232635
+  }
+}

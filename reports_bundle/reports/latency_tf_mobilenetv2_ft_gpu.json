@@ -1,0 +1,9 @@
+{
+  "model": "tf_mobilenetv2_ft",
+  "device": "gpu",
+  "framework": "tensorflow",
+  "median_ms": 5.119540500118092,
+  "p90_ms": 5.3647867999643495,
+  "n": 200,
+  "cpu_count": 4
+}

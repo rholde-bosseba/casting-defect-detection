@@ -1,0 +1,5 @@
+model,framework,trainable_params,epochs_run,best_epoch,best_val_loss,median_sec_per_epoch,train_time_s,unstable_epochs,val_acc,val_precision,val_recall,val_f1,val_pr_auc,val_fn,val_fp
+pt_scratch_cnn,PyTorch,388577,30,29,0.0054,8.8,262.8,6,0.999,1.0,0.9982,0.9991,1.0,1,0
+pt_resnet18_ft,PyTorch,11177025,14,9,0.0051,10.4,145.4,0,0.999,1.0,0.9982,0.9991,1.0,1,0
+tf_scratch_cnn,TensorFlow,388577,30,25,0.0091,10.0,339.5,6,0.998,1.0,0.9965,0.9982,1.0,2,0
+tf_mobilenetv2_ft,TensorFlow,2191041,15,14,0.0062,9.8,331.5,0,0.998,1.0,0.9965,0.9982,1.0,2,0

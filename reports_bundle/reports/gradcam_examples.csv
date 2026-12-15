@@ -1,0 +1,4 @@
+type,idx,filename,p_def,true
+True positive,40,cast_def_0_138.jpeg,1.0,def_front
+FP (misclassified),634,cast_ok_0_62.jpeg,0.1529,ok_front
+Conforming (true negative),624,cast_ok_0_5541.jpeg,0.0,ok_front

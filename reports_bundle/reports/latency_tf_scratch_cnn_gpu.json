@@ -1,0 +1,9 @@
+{
+  "model": "tf_scratch_cnn",
+  "device": "gpu",
+  "framework": "tensorflow",
+  "median_ms": 1.617415500277275,
+  "p90_ms": 1.6763712999363634,
+  "n": 200,
+  "cpu_count": 4
+}

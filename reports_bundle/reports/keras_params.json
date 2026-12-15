@@ -1,0 +1,8 @@
+{
+  "trainable_params": {
+    "tf_scratch_cnn": 388577,
+    "tf_mobilenetv2_ft": 2191041
+  },
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2"
+}
