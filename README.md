@@ -29,13 +29,15 @@ threshold (0.1461) it makes 10 FP. See REPORT.md §4.6 for the calibration analy
 
 ## Repository layout
 
+```text
 .
-├── models/ # predict.py + defect_detector.onnx (+ .onnx.data) ← deployable
-├── reports/ # metrics, thresholds, figures, split
-├── data/ # empty (dataset not redistributed; see data/README.md)
-├── REPORT.md # full report (français)
-├── REPORT_en.md # full report (English)
-└── README.md # this file
+├── models/       # predict.py + defect_detector.onnx (+ .onnx.data) ← deployable
+├── reports/      # metrics, thresholds, figures, split
+├── data/         # empty (dataset not redistributed; see data/README.md)
+├── REPORT.md     # full report (français)
+├── REPORT_en.md  # full report (English)
+└── README.md     # this file
+```
 
 ## Run inference
 
